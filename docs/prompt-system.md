@@ -2,7 +2,7 @@
 
 Four jobs, one shared foundation, and a rule that governs all of it: **the model may never invent work.**
 
-(The parser and the daily summarizer are both runnable without an account, via the demo on [journaled.io](https://journaled.io) — the prompts described here are the ones it uses.)
+(The parser and the daily summarizer survive as the demo on [journaled.io](https://journaled.io), which uses the prompts described here. The live call is usually paused, so the page shows a saved result.)
 
 Three of those jobs write. The fourth *edits* — and its correctness is a claim about what it did **not** change, which turned out to be a harder thing to specify than any of the writing.
 

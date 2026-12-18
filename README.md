@@ -6,20 +6,13 @@ You type what you did today the way you'd say it out loud — *"fixed the printe
 
 Built solo over roughly two months: a Next.js frontend on Vercel, AWS Lambda functions behind API Gateway, PostgreSQL on RDS, and Claude Sonnet 5 behind a provider-agnostic service layer.
 
-**Live at [journaled.io](https://journaled.io)** — there's a demo on the homepage that runs the real parser and summarizer with no account and nothing stored. The app itself is at [app.journaled.io](https://app.journaled.io).
+### Status: Retired, Demo Kept
 
-### Try the full app
+The full app ran at app.journaled.io through December 2026. It's now retired: sign-in is closed, and its accounts, database, and AWS backend are being deleted.
 
-There's a shared demo account — no signup needed. Sign in at **[app.journaled.io](https://app.journaled.io/signin)** with:
+**[journaled.io](https://journaled.io)** keeps the demo: the same parser and daily-summary prompts, now running in a single Vercel function, with nothing stored. The live model call is usually paused to keep costs at zero, and the page shows a real saved result instead. [Email me](mailto:contact@journaled.io) if you'd like to try it live.
 
-| | |
-|---|---|
-| **Email** | `demo@journaled.io` |
-| **Password** | `journaled-demo` |
-
-It comes pre-loaded with three weeks of fictional freelance work across two clients, with daily summaries and a saved weekly report, and every paid feature is on — including Refine. Capture something, generate a report, try revising a summary by instruction.
-
-It's a shared account, so a few things are true of it that aren't true of a real one: **it resets every night** to the same fixture, it runs on its own small daily limits so one visitor can't spend the budget for everyone, and it can't be deleted, renamed, or have its password reset. The guards behind each of those are in the [rate limiter](src/limits.js) and the retention sweep. Nothing you type there is private — treat it like a whiteboard in a lobby.
+Everything below describes the app as it ran in production.
 
 > **This repository is a curated showcase**, not the full source. It holds the architecture write-ups and a handful of files chosen because they carry the interesting decisions. The production repositories are private.
 
